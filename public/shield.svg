@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+<defs>
+<linearGradient id="edge" x2=".7" y2="1"><stop stop-color="white"/><stop offset=".32" stop-color="#6ffaff"/><stop offset=".64" stop-color="#0088ed"/><stop offset="1" stop-color="#49edff"/></linearGradient>
+<linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#1bbfde"/><stop offset=".48" stop-color="#056db0"/><stop offset="1" stop-color="#082361"/></linearGradient>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="s" d="M200 12 Q229 30 261 36 V80 Q260 126 200 156 Q140 126 139 80 V36 Q172 29 200 12Z"/>
+<path id="tick" d="M175 79l17 17 34-37" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+<g fill="none" stroke="#17cfff"><ellipse cx="200" cy="169" rx="152" ry="22" opacity=".23"/><ellipse cx="200" cy="169" rx="112" ry="16" opacity=".48"/><ellipse cx="200" cy="169" rx="68" ry="10" opacity=".7"/></g>
+<g fill="#24dfff"><ellipse cx="200" cy="169" rx="51" ry="4" filter="url(#blur)"/><circle cx="89" cy="167" r="2"/><circle cx="306" cy="185" r="2"/><use href="#s" filter="url(#blur)" opacity=".65"/></g>
+<use href="#s" fill="#064a9d" stroke="url(#edge)" stroke-width="6"/>
+<use href="#s" transform="translate(20 8) scale(.9)" fill="url(#glass)" stroke="#67eeff" stroke-width="1.5"/>
+<path d="M200 20 Q229 37 254 41 V80 Q253 121 200 148Z" fill="#001151" opacity=".27"/>
+<use href="#tick" stroke="cyan" filter="url(#blur)"/><use href="#tick" stroke="#e1ffff"/>
+</svg>

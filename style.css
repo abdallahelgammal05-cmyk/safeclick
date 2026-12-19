@@ -1,0 +1,44 @@
+@tailwind base;@tailwind utilities;
+.site{--bg:#050b18;--text:#f3f7ff;--muted:#9baec7;--accent:#34deff;--border:#1d3049;--box:#0c172a;min-height:100vh;background:radial-gradient(ellipse 60% 410px at center 235px,#006ca330,transparent),var(--bg);color:var(--text);font:500 15px/1.6 'Manrope Variable',Arial,sans-serif;text-align:center;padding-bottom:48px}
+.light{--bg:#f3faff;--text:#081930;--muted:#465d75;--accent:#007798;--border:#c7dbea;--box:white}
+header{border-bottom:1px solid var(--border)}
+.bar{height:80px;max-width:1216px;padding:0 4%;margin:auto;position:relative}
+.brand{font-size:24px;letter-spacing:-1px;gap:8px;font-weight:800}
+b,.brand svg,[aria-current],button:hover,a:hover,.panel svg{color:var(--accent)}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:36px;color:var(--muted);font-weight:650;font-size:14px}
+nav a{line-height:78px;border-bottom:2px solid transparent}
+[aria-current]{border-color:currentColor}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:650}
+.tools{gap:18px}.tools button:last-child{border:1px solid var(--border);border-radius:50%;width:38px;height:38px}.tools button:last-child svg{width:19px}
+.sky{position:relative;padding:39px 0 10px;overflow:hidden}
+.sky:before,.sky:after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#00deff 1px,transparent 1.6px) 11px 8px/157px 113px,radial-gradient(circle,#00bfff 1px,transparent 1.5px) 0 0/229px 79px;mask-image:radial-gradient(ellipse 48% 61%,#000,transparent)}
+.sky:after{background:linear-gradient(#16749950 1px,transparent 1px),linear-gradient(90deg,#16749950 1px,transparent 1px);background-size:54px 54px;transform:perspective(250px) rotateX(62deg);top:36%}
+.sky img{position:relative;z-index:1;margin:auto;width:360px;filter:drop-shadow(0 0 32px #00cfff44)}
+h1{font-size:clamp(36px,5vw,66px);letter-spacing:-.055em;font-weight:800;line-height:1.27}
+:lang(ar) h1{letter-spacing:0;line-height:1.5}
+.sub{font-size:18px;color:var(--muted);margin:12px auto 32px;padding:0 16px}
+form{display:flex;max-width:min(740px,92%);margin:auto;background:var(--box);padding:9px;border:1px solid #21caed99;border-radius:19px;box-shadow:0 0 0 5px #17cfff09,0 8px 40px #00cfff13}
+form:focus-within{border-color:var(--accent)}
+.field{flex:1;min-width:0;padding:0 19px 0 13px;gap:15px;color:var(--muted)}
+.field input{background:transparent;outline:none;min-width:0;flex:1;font-size:16px;color:var(--text)}
+.primary,.primary:hover{background:linear-gradient(110deg,#58ebff,#15c9fc);color:#031527;padding:15px 27px;border-radius:12px;font-weight:800;font-size:16px}.primary:hover{filter:brightness(1.12)}
+.privacy,.examples{color:var(--muted);font-size:13px;gap:8px;margin-top:18px}
+.examples{margin-top:26px;gap:12px}
+.examples button,.panel button{border:1px solid var(--border);padding:6px 13px;border-radius:10px;background:var(--box);font-size:13px}
+.features{max-width:1024px;width:92%;margin:64px auto 0;gap:18px}
+article,.panel{background:linear-gradient(130deg,#108cb10a,transparent),var(--box);border:1px solid var(--border);border-radius:18px;padding:26px;text-align:start}
+article svg{color:var(--accent);background:#00dfff12;border-radius:12px;padding:10px;width:44px;height:44px}
+h3{font-weight:750;font-size:18px;margin:14px 0 5px}
+article p,.panel p{font-size:14px;color:var(--muted)}
+.panel{max-width:min(740px,92%);margin:30px auto;overflow-wrap:anywhere}
+.panel>*{margin:8px 0;margin-inline-end:10px}
+h2{font-weight:800;font-size:25px}
+[role=status]:not(:empty){margin-top:16px;color:var(--accent)}
+@media(max-width:767px){
+.bar{height:107px;align-items:flex-start;padding-top:15px}nav{bottom:0}nav a{line-height:45px;white-space:nowrap}.brand{font-size:20px}.tools{gap:10px}
+.sky{padding:20px 0 6px}.sky img{width:260px}
+.sub{font-size:15px;margin-bottom:24px}
+form{flex-direction:column;gap:10px}.field{padding:12px;gap:9px}.primary{padding:12px}
+.features{margin-top:36px}.examples{gap:6px}.examples button{font-size:11px;padding:6px}
+}
+.source{border-block:1px solid var(--border);padding:16px 0}.source button{color:var(--accent);margin-top:12px}.source p{margin-top:6px}
