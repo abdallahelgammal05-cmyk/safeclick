@@ -50,6 +50,10 @@ return <div className={light?'site light':'site'}>
 <a href="/" className="brand flex items-center" dir="ltr"><ShieldCheck size={34}/><span>Safe<b>Click</b></span></a>
 <nav className="flex">{nav.map((x,i)=><a key={i} aria-current={page===i?'page':undefined} href={['/','/history','/about'][i]} onClick={e=>{e.preventDefault();history.pushState(null,'',e.currentTarget.href);P(i);request.current++;setStatus("idle")}}>{x}</a>)}</nav>
 <div className="tools flex items-center"><button onClick={()=>{A(!ar);store('ar',!ar)}}><Globe size={17}/>{ar?'English':'العربية'}</button><button aria-label={t('Toggle theme','غيّر المظهر')} onClick={()=>{L(!light);store('light',!light)}}>{light?<Moon/>:<Sun/>}</button></div>
+<div className="developer">
+<img src="/abdallah.webp" width="68" height="68" alt="" />
+<div><small>{t("Developed by","تطوير")}</small><strong dir="ltr">Abdallah Elgammal</strong><span dir="ltr">Cybersecurity Engineer</span></div>
+</div>
 </div></header>
 {fail&&<p role="alert">{t('Browser storage unavailable','تخزين المتصفح غير متاح')}</p>}
 {!page?<main>
@@ -89,8 +93,5 @@ return <div className={light?'site light':'site'}>
 <p>{t('HTTP adds 15 points, known shorteners 25 and selected mixed-script lookalikes 40. Any match triggers a warning. Legitimate links may trigger these rules. Points are not probabilities.','HTTP يضيف ١٥ نقطة، والمختصرات المعروفة ٢٥ وبعض الحروف المتشابهة بين الأبجديات ٤٠. أي تطابق يظهر تحذير حتى لو كان الرابط سليم. النقاط مش نسبة احتمال.')}</p>
 <a href="/Phishing.Database-LICENSE.txt">Phishing.Database · MIT</a>
 <p>{t('History is optional. Delete saved domains in History.','السجل اختياري. تقدر تمسح النطاقات المحفوظة من صفحة السجل.')}</p></>}</section>}
-{page!==1&&<footer className={page===2?"developer expanded":"developer"}>
-<img src="/abdallah.webp" width="68" height="68" alt="" />
-<div><small>{t("Developed by","تطوير")}</small><strong dir="ltr">Abdallah Elgammal</strong><span dir="ltr">Cybersecurity Engineer</span></div>
-</footer>}
+
 </div>}

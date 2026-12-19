@@ -42,11 +42,26 @@ form{flex-direction:column;gap:10px}.field{padding:12px;gap:9px}.primary{padding
 .features{margin-top:36px}.examples{gap:6px}.examples button{font-size:11px;padding:6px}
 }
 .source{border-block:1px solid var(--border);padding:16px 0}.source button{color:var(--accent);margin-top:12px}.source p{margin-top:6px}
-.developer{display:flex;align-items:center;justify-content:center;gap:16px;margin:40px auto 0;border-top:1px solid var(--border);padding-top:28px;width:min(92%,1024px);text-align:start}
-.developer img{border-radius:50%;border:1px solid var(--accent);padding:3px;box-shadow:0 0 22px #18cbff20}
-.developer small{color:var(--accent);font-weight:700}
-.developer strong{display:block;font-size:17px}
-.developer span{font-size:14px;color:var(--muted)}
-.developer.expanded{border:0;margin-top:0;padding-top:0;flex-direction:column;text-align:center}
-.expanded img{width:124px;height:124px}
-.expanded strong{font-size:23px}
+header .bar{display:grid;grid-template-columns:auto 1fr auto auto;gap:24px;align-items:center}
+.bar nav{position:static;transform:none;justify-self:center}
+.developer{display:flex;align-items:center;gap:11px;text-align:start;border-inline-start:1px solid var(--border);padding-inline-start:22px;line-height:1.4}
+.developer img{border-radius:50%;border:1px solid var(--accent);padding:2px;width:54px;height:54px;box-shadow:0 0 16px #18cbff20}
+.developer small{color:var(--accent);font-size:11px;font-weight:700}
+.developer strong{display:block;font-size:15px}
+.developer span{font-size:12px;color:var(--muted)}
+@media(max-width:920px){
+header .bar{height:auto;grid-template-columns:1fr auto;gap:6px 0;padding-top:10px}
+.developer{grid-area:1/2;border:none;padding:0;justify-self:end;gap:6px}
+.developer img{height:44px;width:44px}
+.developer strong{font-size:13px}
+.developer span{font-size:11px}
+.bar nav{justify-self:start;gap:clamp(10px,4vw,30px);font-size:13px}
+.bar nav a{line-height:46px}
+.tools{justify-self:end;gap:10px;font-size:13px}
+}
+@media(max-width:400px){
+.brand{font-size:16px;gap:3px}
+.brand svg{width:25px}
+.tools button{gap:4px}
+.bar nav{gap:10px}
+}
