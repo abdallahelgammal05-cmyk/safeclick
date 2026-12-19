@@ -1,4 +1,6 @@
 # SafeClick
+[Live demo](https://safeclick-seven.vercel.app/)
+
 A bilingual, browser-only URL checker built with Next.js, TypeScript and Tailwind CSS.
 
 Use Node 24 and run `npm ci`, then `npm run dev`. Visit http://localhost:3000.
