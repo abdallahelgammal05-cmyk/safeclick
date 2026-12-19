@@ -89,4 +89,8 @@ return <div className={light?'site light':'site'}>
 <p>{t('HTTP adds 15 points, known shorteners 25 and selected mixed-script lookalikes 40. Any match triggers a warning. Legitimate links may trigger these rules. Points are not probabilities.','HTTP يضيف ١٥ نقطة، والمختصرات المعروفة ٢٥ وبعض الحروف المتشابهة بين الأبجديات ٤٠. أي تطابق يظهر تحذير حتى لو كان الرابط سليم. النقاط مش نسبة احتمال.')}</p>
 <a href="/Phishing.Database-LICENSE.txt">Phishing.Database · MIT</a>
 <p>{t('History is optional. Delete saved domains in History.','السجل اختياري. تقدر تمسح النطاقات المحفوظة من صفحة السجل.')}</p></>}</section>}
+{page!==1&&<footer className={page===2?"developer expanded":"developer"}>
+<img src="/abdallah.webp" width="68" height="68" alt="" />
+<div><small>{t("Developed by","تطوير")}</small><strong dir="ltr">Abdallah Elgammal</strong><span dir="ltr">Cybersecurity Engineer</span></div>
+</footer>}
 </div>}

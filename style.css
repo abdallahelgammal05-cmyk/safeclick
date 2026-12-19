@@ -42,3 +42,11 @@ form{flex-direction:column;gap:10px}.field{padding:12px;gap:9px}.primary{padding
 .features{margin-top:36px}.examples{gap:6px}.examples button{font-size:11px;padding:6px}
 }
 .source{border-block:1px solid var(--border);padding:16px 0}.source button{color:var(--accent);margin-top:12px}.source p{margin-top:6px}
+.developer{display:flex;align-items:center;justify-content:center;gap:16px;margin:40px auto 0;border-top:1px solid var(--border);padding-top:28px;width:min(92%,1024px);text-align:start}
+.developer img{border-radius:50%;border:1px solid var(--accent);padding:3px;box-shadow:0 0 22px #18cbff20}
+.developer small{color:var(--accent);font-weight:700}
+.developer strong{display:block;font-size:17px}
+.developer span{font-size:14px;color:var(--muted)}
+.developer.expanded{border:0;margin-top:0;padding-top:0;flex-direction:column;text-align:center}
+.expanded img{width:124px;height:124px}
+.expanded strong{font-size:23px}
