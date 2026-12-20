@@ -46,7 +46,28 @@ const features=[
 [ShieldCheck,t('Clear results','نتائج واضحة'),t('Understand each warning and decide what to do next.','افهم سبب كل تحذير واعرف تتصرف إزاي.')]] as const
 return <div className={light?'site light':'site'}>
 <Head><title>SafeClick | Link Safety Checker</title></Head>
-<header><div className="bar flex items-center justify-between">
+<header>
+<style>{`
+header .bar{grid-template-columns:auto auto 1fr auto auto}
+.developer.nouran{border:0;border-inline-end:1px solid var(--border);padding:0;padding-inline-end:22px}
+@media(max-width:1140px){
+  header .bar{height:auto;grid-template-columns:1fr auto;gap:8px 0;padding-block:10px}
+  .tools{grid-area:1/2;justify-self:end}
+  .bar nav{grid-area:2/1/3/3;justify-self:center}
+  .bar nav a{line-height:40px}
+  .bar .developer{grid-area:3/2;justify-self:end;border:0;padding:0}
+  .bar .nouran{grid-column:1;justify-self:start}
+}
+@media(max-width:420px){
+  .bar .developer strong{font-size:clamp(10px,3vw,12px)}
+  .bar .developer span{font-size:10px}
+  .bar .developer img{width:32px;height:32px}
+}
+`}</style>
+<div className="bar flex items-center justify-between">
+<div className="developer nouran" dir={ar?"rtl":"ltr"}>
+<div dir="ltr"><small>Engineer</small> <strong>NOURAN BARAKAT</strong></div>
+</div>
 <a href="/" className="brand flex items-center" dir="ltr"><ShieldCheck size={34}/><span>Safe<b>Click</b></span></a>
 <nav className="flex">{nav.map((x,i)=><a key={i} aria-current={page===i?'page':undefined} href={['/','/history','/about'][i]} onClick={e=>{e.preventDefault();history.pushState(null,'',e.currentTarget.href);P(i);request.current++;setStatus("idle")}}>{x}</a>)}</nav>
 <div className="tools flex items-center"><button onClick={()=>{A(!ar);store('ar',!ar)}}><Globe size={17}/>{ar?'English':'العربية'}</button><button aria-label={t('Toggle theme','غيّر المظهر')} onClick={()=>{L(!light);store('light',!light)}}>{light?<Moon/>:<Sun/>}</button></div>
